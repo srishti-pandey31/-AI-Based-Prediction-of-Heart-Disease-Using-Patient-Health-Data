@@ -1,0 +1,37 @@
+export const FEATURE_META = {
+  age:      { label:'Age',             unit:'years', icon:'👤', type:'number',
+              tooltip:'Patient age in years', min:20,  max:100, step: 1 },
+  sex:      { label:'Gender',          unit:'',      icon:'⚤',  type:'select',
+              options:[{v:'1',l:'Male'},{v:'0',l:'Female'}] },
+  cp:       { label:'Chest Pain Type', unit:'',      icon:'💢', type:'select',
+              options:[{v:'0',l:'Typical Angina'},{v:'1',l:'Atypical'},
+                       {v:'2',l:'Non-anginal'},{v:'3',l:'Asymptomatic'}] },
+  trestbps: { label:'Resting BP',      unit:'mmHg',  icon:'🩺', type:'number',
+              tooltip:'Resting blood pressure on admission', min:80, max:210, step: 1 },
+  chol:     { label:'Cholesterol',     unit:'mg/dl', icon:'🧪', type:'number',
+              tooltip:'Serum cholesterol in mg/dl', min:100, max:600, step: 1 },
+  fbs:      { label:'Fasting Blood Sugar',unit:'',   icon:'🩸', type:'select',
+              options:[{v:'1',l:'Yes (>120)'},{v:'0',l:'No'}] },
+  restecg:  { label:'Rest ECG',        unit:'',      icon:'📈', type:'select',
+              options:[{v:'0',l:'Normal'},{v:'1',l:'ST-T Abnormality'},
+                       {v:'2',l:'LV Hypertrophy'}] },
+  thalach:  { label:'Max Heart Rate',  unit:'bpm',   icon:'❤️', type:'number',
+              tooltip:'Max HR during exercise', min:60, max:210, step: 1 },
+  exang:    { label:'Exercise Angina', unit:'',      icon:'🏃', type:'select',
+              options:[{v:'1',l:'Yes'},{v:'0',l:'No'}] },
+  oldpeak:  { label:'ST Depression',   unit:'mm',    icon:'📉', type:'number',
+              tooltip:'ST depression induced by exercise', min:0, max:7, step: 0.1 },
+  slope:    { label:'Slope',           unit:'',      icon:'↗️', type:'select',
+              options:[{v:'0',l:'Upsloping'},{v:'1',l:'Flat'},{v:'2',l:'Down'}] },
+  ca:       { label:'Major Vessels',   unit:'',      icon:'🫀', type:'select',
+              options:[{v:'0',l:'0'},{v:'1',l:'1'},{v:'2',l:'2'},{v:'3',l:'3'}] },
+  thal:     { label:'Thalassemia',     unit:'',      icon:'🔬', type:'select',
+              options:[{v:'0',l:'Unknown'}, {v:'1',l:'Normal'},{v:'2',l:'Fixed Defect'},
+                       {v:'3',l:'Reversible Defect'}] },
+};
+
+export const FORM_STEPS = [
+  { id: 'basic', label: 'Basic Info', fields: ['age', 'sex', 'cp', 'trestbps'] },
+  { id: 'clinical', label: 'Clinical Data', fields: ['chol', 'fbs', 'restecg', 'thalach'] },
+  { id: 'advanced', label: 'Advanced Metrics', fields: ['exang', 'oldpeak', 'slope', 'ca', 'thal'] }
+];
